@@ -1,0 +1,21 @@
+[project]
+name = "web-java-quarkus"
+type = "web"
+stack = "java"
+template = "quarkus"
+ci = "github"
+language = "java"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-java-quarkus"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[build]
+start = "java -jar target/quarkus-app/quarkus-run.jar"
+
+[gitflow.protection]
+enforce = true
