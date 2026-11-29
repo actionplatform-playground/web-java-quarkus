@@ -6,7 +6,7 @@
 
   <groupId>com.actionplatformplayground.web_java_quarkus</groupId>
   <artifactId>web-java-quarkus</artifactId>
-  <version>0.0.0</version>
+  <version>0.1.0</version>
   <packaging>jar</packaging>
 
   <name>web-java-quarkus</name>
